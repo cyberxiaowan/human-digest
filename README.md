@@ -28,7 +28,12 @@
 
 ## 怎么用？
 
-### 方式 1：Agent 工具一键安装（Claude Code / Codex / Antigravity / Cursor）
+### 方式 1：任意支持 Skill 的 Agent 通用（不挑工具）
+
+兼容 Claude Code、Codex、Antigravity、Cursor、OpenClaw、Windsurf、Gemini CLI 等几乎所有主流 Agent：
+
+- **最省事**：直接把本仓库链接发给你的 Agent，说一句「帮我安装这个 Skill」即可；
+- **命令行一键安装**：
 
 ```bash
 npx skills add cyberxiaowan/human-digest
@@ -43,9 +48,9 @@ git clone https://github.com/cyberxiaowan/human-digest.git ~/.agents/skills/huma
 装完后，直接把逐字稿、语音转文字或群聊记录丢给 Agent，说一句：
 > 「用 human-digest 帮我提纯这段文本。」
 
-### 方式 2：网页版 AI 直接用（零命令行）
+### 方式 2：网页版 / 手机端 AI 直接用（零命令行）
 
-打开 [`PROMPT_WEB.md`](./PROMPT_WEB.md)，把规则复制到 ChatGPT / Claude / Gemini / Kimi / 豆包的新对话里，再粘贴原文即可。
+打开 [`PROMPT_WEB.md`](./PROMPT_WEB.md)，把规则复制到 ChatGPT / Claude / Gemini / Kimi / 豆包 / YouMind 的新对话里，再粘贴原文即可。
 
 ---
 
