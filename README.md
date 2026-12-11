@@ -60,9 +60,9 @@ git clone https://github.com/cyberxiaowan/human-digest.git ~/.agents/skills/huma
 
 ## 相关开源
 
-- [`xiaowan-wechat-layout-lite`](https://github.com/cyberxiaowan/xiaowan-wechat-layout-lite) — 提纯完之后，顺手排成舒服的公众号手机阅读排版
-- [`cyber-xiaowan`](https://github.com/cyberxiaowan/cyber-xiaowan) — 思考与判断搭档
+- [`xiaowan-wechat-layout-skill`](https://github.com/cyberxiaowan/xiaowan-wechat-layout-skill) — 提纯完之后，顺手排成舒服的公众号手机阅读排版
+- [`cyber-xiaowan`](https://github.com/cyberxiaowan/cyber-xiaowan) — 装进 Personal Agent 的思考与判断搭档
 
 ---
 
-*by [@小晚不在](https://xiaowanbuzai.com)（X: [@bbkirstry](https://x.com/bbkirstry)）· MIT License*
+*by [@小晚不在](https://xiaowanbuzai.com)（GitHub: [@cyberxiaowan](https://github.com/cyberxiaowan) · X: [@bbkirstry](https://x.com/bbkirstry)）· MIT License*
