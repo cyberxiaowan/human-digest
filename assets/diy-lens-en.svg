@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 440" width="1120" height="440" role="img" aria-label="Same podcast through three different DIY reading lenses">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1120" height="440" rx="18" fill="#FAF8F4" stroke="#E4DFD5" stroke-width="1.5"/>
+
+  <text x="40" y="44" class="mono" font-size="12" font-weight="600" fill="#7A7368" letter-spacing="1.1">DIY PERSONAL LENS · SAME SOURCE, DIFFERENT READING ORDER</text>
+  <text x="1080" y="44" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#1E5A46">1 EPISODE × 3 FOUR-LINE LENSES</text>
+  <line x1="40" y1="60" x2="1080" y2="60" stroke="#E6E1D8" stroke-width="1"/>
+
+  <!-- Card 1 -->
+  <rect x="40" y="84" width="330" height="258" rx="13" fill="#FFFFFF" stroke="#E4DFD5" stroke-width="1.2"/>
+  <rect x="40" y="84" width="330" height="42" rx="13" fill="#F2EFE8"/>
+  <rect x="40" y="112" width="330" height="14" fill="#F2EFE8"/>
+  <text x="60" y="110" class="sans" font-size="14" font-weight="700" fill="#292524">01 · Indie Developer</text>
+  <text x="60" y="150" class="mono" font-size="11" font-weight="700" fill="#7A7368">SURFACED FIRST</text>
+  <rect x="58" y="162" width="294" height="58" rx="8" fill="#FEF7E0" stroke="#F0DC9B" stroke-width="1"/>
+  <text x="70" y="183" class="sans" font-size="12.5" font-weight="700" fill="#292524">[10:15] Eden drops AI content agent</text>
+  <text x="70" y="203" class="sans" font-size="11.8" fill="#5E5850">Auto-posting builds no brand; pivoting to ideation</text>
+  <text x="60" y="246" class="sans" font-size="12.2" fill="#3F3B36">• Solo creators rarely ship monetized SaaS</text>
+  <text x="60" y="268" class="sans" font-size="12.2" fill="#3F3B36">• Data moat sits in cross-platform metrics</text>
+  <line x1="60" y1="292" x2="350" y2="292" stroke="#EFECE6" stroke-width="1"/>
+  <text x="60" y="316" class="sans" font-size="11.8" fill="#8C8478">Compressed: LLM API &amp; basic prompting 101</text>
+
+  <!-- Card 2 -->
+  <rect x="395" y="84" width="330" height="258" rx="13" fill="#FFFFFF" stroke="#E4DFD5" stroke-width="1.2"/>
+  <rect x="395" y="84" width="330" height="42" rx="13" fill="#EFF7F3"/>
+  <rect x="395" y="112" width="330" height="14" fill="#EFF7F3"/>
+  <text x="415" y="110" class="sans" font-size="14" font-weight="700" fill="#144D3B">02 · Creator / Solopreneur</text>
+  <text x="415" y="150" class="mono" font-size="11" font-weight="700" fill="#7A7368">SURFACED FIRST</text>
+  <rect x="413" y="162" width="294" height="58" rx="8" fill="#FEF7E0" stroke="#F0DC9B" stroke-width="1"/>
+  <text x="425" y="183" class="sans" font-size="12.5" font-weight="700" fill="#292524">[11:56] Software vs. writing conflict</text>
+  <text x="425" y="203" class="sans" font-size="11.8" fill="#5E5850">His content dropped; AI can’t bridge both modes</text>
+  <text x="415" y="246" class="sans" font-size="12.2" fill="#3F3B36">• AI 80% drafts + human edits cut 12h to 4h</text>
+  <text x="415" y="268" class="sans" font-size="12.2" fill="#3F3B36">• Naming concepts + Idea Museum mechanics</text>
+  <line x1="415" y1="292" x2="705" y2="292" stroke="#EFECE6" stroke-width="1"/>
+  <text x="415" y="316" class="sans" font-size="11.8" fill="#8C8478">Compressed: Attention economy 101 basics</text>
+
+  <!-- Card 3 -->
+  <rect x="750" y="84" width="330" height="258" rx="13" fill="#FFFFFF" stroke="#E4DFD5" stroke-width="1.2"/>
+  <rect x="750" y="84" width="330" height="42" rx="13" fill="#F2EFE8"/>
+  <rect x="750" y="112" width="330" height="14" fill="#F2EFE8"/>
+  <text x="770" y="110" class="sans" font-size="14" font-weight="700" fill="#292524">03 · Brand / Strategist</text>
+  <text x="770" y="150" class="mono" font-size="11" font-weight="700" fill="#7A7368">SURFACED FIRST</text>
+  <rect x="768" y="162" width="294" height="58" rx="8" fill="#FEF7E0" stroke="#F0DC9B" stroke-width="1"/>
+  <text x="780" y="183" class="sans" font-size="12.5" font-weight="700" fill="#292524">[06:34] Half of brand deals flop</text>
+  <text x="780" y="203" class="sans" font-size="11.8" fill="#5E5850">$2k–$10k per 60s Reel, often just VC spend</text>
+  <text x="770" y="246" class="sans" font-size="12.2" fill="#3F3B36">• Brand vs. content strategy: who misses you?</text>
+  <text x="770" y="268" class="sans" font-size="12.2" fill="#3F3B36">• $10k–$75k/mo is pitch only, zero deals cited</text>
+  <line x1="770" y1="292" x2="1060" y2="292" stroke="#EFECE6" stroke-width="1"/>
+  <text x="770" y="316" class="sans" font-size="11.8" fill="#8C8478">Compressed: Secondary Goldman / IAB stats</text>
+
+  <!-- Immutable Truth Floor -->
+  <rect x="40" y="364" width="1040" height="50" rx="10" fill="#1E5A46"/>
+  <text x="560" y="394" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#FAF8F4">Non-Mutation Rule: Your interests can change what comes first. They cannot change what the speaker said.</text>
+</svg>

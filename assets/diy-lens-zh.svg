@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 440" width="1120" height="440" role="img" aria-label="同一期播客在不同 DIY 个人滤镜下的阅读优先级">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1120" height="440" rx="18" fill="#FAF8F4" stroke="#E4DFD5" stroke-width="1.5"/>
+
+  <!-- Top header -->
+  <text x="40" y="44" class="mono" font-size="12" font-weight="600" fill="#7A7368" letter-spacing="1.1">DIY PERSONAL LENS · SAME TRANSCRIPT, DIFFERENT READING ORDER</text>
+  <text x="1080" y="44" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#1E5A46">同一期 Dan Koe 播客 · 三个 4 行 lens.md</text>
+  <line x1="40" y1="60" x2="1080" y2="60" stroke="#E6E1D8" stroke-width="1"/>
+
+  <!-- Card 1: Indie Dev -->
+  <rect x="40" y="84" width="330" height="258" rx="13" fill="#FFFFFF" stroke="#E4DFD5" stroke-width="1.2"/>
+  <rect x="40" y="84" width="330" height="42" rx="13" fill="#F2EFE8"/>
+  <rect x="40" y="112" width="330" height="14" fill="#F2EFE8"/>
+  <text x="60" y="110" class="sans" font-size="14" font-weight="700" fill="#292524">01 · 独立开发者 lens.md</text>
+  <text x="60" y="150" class="sans" font-size="12" font-weight="700" fill="#7A7368">最先看到的内容</text>
+  <rect x="58" y="162" width="294" height="58" rx="8" fill="#FEF7E0" stroke="#F0DC9B" stroke-width="1"/>
+  <text x="70" y="183" class="sans" font-size="12.5" font-weight="700" fill="#292524">[10:15] Eden 放弃 AI 内容 Agent</text>
+  <text x="70" y="204" class="sans" font-size="12" fill="#5E5850">纯自动发文建不出品牌，转做创意辅助</text>
+  <text x="60" y="246" class="sans" font-size="12.5" fill="#3F3B36">• 创作者无团队难兼顾变现软件</text>
+  <text x="60" y="269" class="sans" font-size="12.5" fill="#3F3B36">• 工具真实护城河在跨平台数据层</text>
+  <line x1="60" y1="292" x2="350" y2="292" stroke="#EFECE6" stroke-width="1"/>
+  <text x="60" y="317" class="sans" font-size="12" fill="#8C8478">自动压缩：LLM API 与 Prompt 入门科普</text>
+
+  <!-- Card 2: Creator -->
+  <rect x="395" y="84" width="330" height="258" rx="13" fill="#FFFFFF" stroke="#E4DFD5" stroke-width="1.2"/>
+  <rect x="395" y="84" width="330" height="42" rx="13" fill="#EFF7F3"/>
+  <rect x="395" y="112" width="330" height="14" fill="#EFF7F3"/>
+  <text x="415" y="110" class="sans" font-size="14" font-weight="700" fill="#144D3B">02 · 内容创作者 lens.md</text>
+  <text x="415" y="150" class="sans" font-size="12" font-weight="700" fill="#7A7368">最先看到的内容</text>
+  <rect x="413" y="162" width="294" height="58" rx="8" fill="#FEF7E0" stroke="#F0DC9B" stroke-width="1"/>
+  <text x="425" y="183" class="sans" font-size="12.5" font-weight="700" fill="#292524">[11:56] 做软件与创作状态冲突</text>
+  <text x="425" y="204" class="sans" font-size="12" fill="#5E5850">Dan 自曝内容下滑，AI 救不了模式切换</text>
+  <text x="415" y="246" class="sans" font-size="12.5" fill="#3F3B36">• AI 吐八成草稿 + 人工改稿 12h → 4h</text>
+  <text x="415" y="269" class="sans" font-size="12.5" fill="#3F3B36">• 命名自有概念 + 灵感博物馆低成本打法</text>
+  <line x1="415" y1="292" x2="705" y2="292" stroke="#EFECE6" stroke-width="1"/>
+  <text x="415" y="317" class="sans" font-size="12" fill="#8C8478">自动压缩：注意力经济与起号 101 常识</text>
+
+  <!-- Card 3: Brand / Product Researcher -->
+  <rect x="750" y="84" width="330" height="258" rx="13" fill="#FFFFFF" stroke="#E4DFD5" stroke-width="1.2"/>
+  <rect x="750" y="84" width="330" height="42" rx="13" fill="#F2EFE8"/>
+  <rect x="750" y="112" width="330" height="14" fill="#F2EFE8"/>
+  <text x="770" y="110" class="sans" font-size="14" font-weight="700" fill="#292524">03 · 品牌与策略人 lens.md</text>
+  <text x="770" y="150" class="sans" font-size="12" font-weight="700" fill="#7A7368">最先看到的内容</text>
+  <rect x="768" y="162" width="294" height="58" rx="8" fill="#FEF7E0" stroke="#F0DC9B" stroke-width="1"/>
+  <text x="780" y="183" class="sans" font-size="12.5" font-weight="700" fill="#292524">[06:34] 高价商单约一半效果不好</text>
+  <text x="780" y="204" class="sans" font-size="12" fill="#5E5850">单条 60s 短视频收 $2k–$10k，很多只是烧钱</text>
+  <text x="770" y="246" class="sans" font-size="12.5" fill="#3F3B36">• 品牌策略 vs 内容策略：停更后谁会找你</text>
+  <text x="770" y="269" class="sans" font-size="12.5" fill="#3F3B36">• 1–7.5 万美金月费仅为设想，无成交记录</text>
+  <line x1="770" y1="292" x2="1060" y2="292" stroke="#EFECE6" stroke-width="1"/>
+  <text x="770" y="317" class="sans" font-size="12" fill="#8C8478">自动压缩：高盛 / IAB 行业大盘二手引用</text>
+
+  <!-- Immutable Truth Floor -->
+  <rect x="40" y="364" width="1040" height="50" rx="10" fill="#1E5A46"/>
+  <text x="560" y="394" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#FAF8F4">红线不变：你关心什么，可以改变哪些内容先出现；但绝不能改变原作者说过什么。</text>
+</svg>
