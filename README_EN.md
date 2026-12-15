@@ -10,7 +10,7 @@ Long conversations, turned into notes worth reading.
 npx skills add cyberxiaowan/human-digest
 ```
 
-[Install](#install) · [Web prompt](./PROMPT_WEB_EN.md) · [Your own reading lens](#your-own-reading-lens) · [Evals](./evals/)
+[Install](#install) · [Web prompt](./PROMPT_WEB_EN.md) · [Your own reading lens](#your-own-reading-lens) · [Evals & sample](#evals--sample-output)
 
 ## Why I built this
 
@@ -63,32 +63,33 @@ npx skills add cyberxiaowan/human-digest
 
 Designed for Agent Skills-compatible clients such as Claude Code, Codex, Cursor, Antigravity and OpenClaw. You can also install it manually in your client's supported skills directory.
 
-Send a transcript, `.txt` / `.md` / `.srt` file, transcribed voice memo or chat log:
+Restart your client (or reload skills), then send a transcript, `.txt` / `.md` / `.srt` file, transcribed voice memo or chat log:
 
 ```text
 Digest this interview with human-digest.
 ```
 
-Video and podcast links work when your client can retrieve the full transcript. The skill does not include a downloader or transcription service. Very long inputs are subject to the limits of the model and client you're using.
+To confirm it loaded, ask your agent which skills are available and verify `human-digest` appears. Video and podcast links work when your client can retrieve the full transcript. The skill does not include a downloader or transcription service. Very long inputs are subject to the limits of the model and client you're using.
 
 **No terminal?** Copy [`PROMPT_WEB_EN.md`](./PROMPT_WEB_EN.md) into your usual AI chat and paste your transcript right underneath.
 
 This is a standalone Markdown skill: no bundled scripts, no telemetry or upload code, and no dependency on another skill pack. It contains only public editorial methods and examples—completely isolated from any private notes or personal records. It is not intended for verbatim legal records, formal proofs, or fifty-word summaries.
 
-## Evals
+## Evals & Sample Output
 
-For v2.2, we compared outputs from the same 33-minute Dan Koe video transcript and tested a four-and-a-half-hour Chinese interview with Zhang Xiaojun and Qi Junyuan (around 92,000 Chinese characters).
+While refining v2.2, we stress-tested it on two demanding transcripts: a 33-minute Dan Koe English video (mixing creator-economy basics, product promos, a 10-group interview playbook, and brief candid admissions) and a four-and-a-half-hour Chinese interview with Zhang Xiaojun and Qi Junyuan (~92,000 Chinese characters).
 
-Around `10:15` in the Dan Koe video, he talks about Eden moving away from an AI content agent. None of the six initial summaries explicitly captured that product decision. A revised version did. In an internal blind three-way comparison, the revised version scored 22/25 and ranked first. That's one reported comparison, not a general cross-model benchmark.
+Around `10:15` in the Dan Koe video, he mentions that Eden is pivoting away from being an AI content agent. Standard summary prompts—and our own earlier drafts—routinely skipped that 15-second remark while copying the full checklist. With v2.2's dual scan and internal source ledger, a clean-room **0-config** run catches all 6 ground-truth checks and 4 hygiene checks.
 
-I've included the checks so you can run your own comparison:
+Instead of quoting unverifiable benchmark scores, the checklist and a **full, unedited v2.2 sample output** are included right in the repo so you can inspect every claim yourself or run the same transcript through your current workflow:
 
-- [`evals/`](./evals/) — evaluation method and criteria
-- [`Dan Koe checklist`](./evals/dan-koe-2027-checklist.md) — six source-located test points
+- [`evals/`](./evals/) — evaluation method, criteria, and lens invariance test
+- [`Dan Koe checklist`](./evals/dan-koe-2027-checklist.md) — 6 source-located verification traps + 4 hygiene checks
+- [`v2.2 sample output (0-config, Chinese)`](./evals/sample-output-dan-koe-v2.2.md) — unedited clean-room run from the current `SKILL.md`
 - [`Output examples`](./references/examples.md) — two ways to edit the same spoken material
 - [`Hidden signal reference`](./references/hidden-signals.md) — what to look for and how to preserve attribution
 
-If you try it on a conversation you care about, I'd love to know what it missed. That's often more useful to me than hearing that a summary looks good.
+Scope note: one verified sample run is not a universal cross-model guarantee—long-context adherence still varies across models and clients. If you try `human-digest` on a conversation you care about, I'd love to know what it missed. That's often more useful to me than hearing that a summary looks good.
 
 ## Other open-source projects
 

@@ -18,6 +18,7 @@ Most writing and summary skills are judged by vibes ("looks clean!"). In practic
 
 To make any public benchmark reproducible, record the exact transcript version, model version, full prompt, whether a lens was used, and every raw output.
 
-## Available benchmark checklists
+## Available benchmark checklists & samples
 
-- [`dan-koe-2027-checklist.md`](./dan-koe-2027-checklist.md) — 6 timestamped ground-truth traps from Dan Koe's 33-minute video (`The Most Lucrative AI Business 2027`)
+- [`dan-koe-2027-checklist.md`](./dan-koe-2027-checklist.md) — 6 timestamped ground-truth traps + 4 hygiene checks from Dan Koe's 33-minute video (`The Most Lucrative AI Business 2027`)
+- [`sample-output-dan-koe-v2.2.md`](./sample-output-dan-koe-v2.2.md) — Unedited clean-room Chinese output generated directly from `human-digest` v2.2.0 (`0-config`, no personal lens) against the checklist above

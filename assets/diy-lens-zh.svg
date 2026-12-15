@@ -10,7 +10,7 @@
 
   <!-- Top header -->
   <text x="40" y="44" class="mono" font-size="12" font-weight="600" fill="#7A7368" letter-spacing="1.1">DIY PERSONAL LENS · SAME TRANSCRIPT, DIFFERENT READING ORDER</text>
-  <text x="1080" y="44" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#1E5A46">同一期 Dan Koe 播客 · 三个 4 行 lens.md</text>
+  <text x="1080" y="44" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#1E5A46">同一期 Dan Koe 视频 · 三个 4 行 lens.md</text>
   <line x1="40" y1="60" x2="1080" y2="60" stroke="#E6E1D8" stroke-width="1"/>
 
   <!-- Card 1: Indie Dev -->
@@ -23,7 +23,7 @@
   <text x="70" y="183" class="sans" font-size="12.5" font-weight="700" fill="#292524">[10:15] Eden 放弃 AI 内容 Agent</text>
   <text x="70" y="204" class="sans" font-size="12" fill="#5E5850">纯自动发文建不出品牌，转做创意辅助</text>
   <text x="60" y="246" class="sans" font-size="12.5" fill="#3F3B36">• 创作者无团队难兼顾变现软件</text>
-  <text x="60" y="269" class="sans" font-size="12.5" fill="#3F3B36">• 工具真实护城河在跨平台数据层</text>
+  <text x="60" y="269" class="sans" font-size="12.5" fill="#3F3B36">• 跨平台十亿级帖子数据是少有人有的优势</text>
   <line x1="60" y1="292" x2="350" y2="292" stroke="#EFECE6" stroke-width="1"/>
   <text x="60" y="317" class="sans" font-size="12" fill="#8C8478">自动压缩：LLM API 与 Prompt 入门科普</text>
 
@@ -36,7 +36,7 @@
   <rect x="413" y="162" width="294" height="58" rx="8" fill="#FEF7E0" stroke="#F0DC9B" stroke-width="1"/>
   <text x="425" y="183" class="sans" font-size="12.5" font-weight="700" fill="#292524">[11:56] 做软件与创作状态冲突</text>
   <text x="425" y="204" class="sans" font-size="12" fill="#5E5850">Dan 自曝内容下滑，AI 救不了模式切换</text>
-  <text x="415" y="246" class="sans" font-size="12.5" fill="#3F3B36">• AI 吐八成草稿 + 人工改稿 12h → 4h</text>
+  <text x="415" y="246" class="sans" font-size="12.5" fill="#3F3B36">• AI 出近成稿 + 人工改稿 12h→4h（转述）</text>
   <text x="415" y="269" class="sans" font-size="12.5" fill="#3F3B36">• 命名自有概念 + 灵感博物馆低成本打法</text>
   <line x1="415" y1="292" x2="705" y2="292" stroke="#EFECE6" stroke-width="1"/>
   <text x="415" y="317" class="sans" font-size="12" fill="#8C8478">自动压缩：注意力经济与起号 101 常识</text>

@@ -35,10 +35,10 @@ Same raw spoken input: a 28-minute segment from *Zhang Xiaojun's Business Interv
 
 在肖弘看来，它最难得的地方是没应激、一直按自己的节奏干——没火的时候就在开源，做 App 也极其克制，只是把底层能力用最朴素的壳端出来。
 
-> 产品上真正打穿普通人的点就一个：把思考过程摊开给人看。连老家不懂技术的朋友用完都能立刻感到不一样，因为你能亲眼看见它是怎么想通这个问题的。
+按他的看法，产品上真正打穿普通人的点反而很朴素：把思考过程摊开给人看。连老家不懂技术的朋友用完都能立刻感到不一样，因为你能亲眼看见它是怎么想通这个问题的。
 
 **Why it works**:
 - Concrete judgment `###` subheadings instead of generic FAQ or topic labels;
-- Short, airy paragraphs (~70–110 chars), zero `**Bold Label**:` AI walls, and 1 clean pull-quote;
-- Natural attribution ("按肖弘的观察 / 在肖弘看来") without announcer stiffness or hijacking `"我"`;
+- Short, airy paragraphs (~70–110 chars) and zero `**Bold Label**:` AI walls;
+- Natural attribution ("按肖弘的观察 / 在肖弘看来 / 按他的看法") without announcer stiffness, hijacking `"我"`, or disguising paraphrases as direct quotes;
 - Keeps vivid concrete scenes ("硅谷大厂下午四点遛狗", "老家不懂技术的朋友") and stops cleanly with zero moralizing closer.
